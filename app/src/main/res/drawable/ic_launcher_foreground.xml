@@ -1,0 +1,6 @@
+<!-- Made with claudOct by 1982/Hexcode -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFF" android:pathData="M32,46h12l26,-16v48l-26,-16h-12z" />
+</vector>
